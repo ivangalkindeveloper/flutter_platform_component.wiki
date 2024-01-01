@@ -26,6 +26,7 @@
 [Navigation](https://github.com/ivangalkindeveloper/flutter_platform_component/wiki/Navigation)\
 [Picker](https://github.com/ivangalkindeveloper/flutter_platform_component/wiki/Picker)\
 [PINField](https://github.com/ivangalkindeveloper/flutter_platform_component/wiki/PINField)\
+[PopUp](https://github.com/ivangalkindeveloper/flutter_platform_component/wiki/PopUp)\
 [Radio](https://github.com/ivangalkindeveloper/flutter_platform_component/wiki/Radio)\
 [Scaffold](https://github.com/ivangalkindeveloper/flutter_platform_component/wiki/Scaffold)\
 [Scrollbar](https://github.com/ivangalkindeveloper/flutter_platform_component/wiki/Scrollbar)\
