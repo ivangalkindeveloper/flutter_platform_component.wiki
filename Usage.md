@@ -1,4 +1,3 @@
-## Usage
 ### 1) Fill entities
 Create and fill the presentational entities you need from the interfaces that this package provides:
 ```dart
