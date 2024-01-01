@@ -73,7 +73,7 @@ class Application extends StatelessWidget {
 }
 ```
 ### 3) Use components
-All basic components are named "FPC<component-name>".\
+All basic components are named "FPC{component-name}".\
 Usage basic components:
 ```dart
 FPCButton(
@@ -84,7 +84,7 @@ FPCButton(
   onPressed: _next,
 ),
 ```
-All ready-made components are named "FPC<color><component-name>".\
+All ready-made components are named "FPC{color}{component-name}".\
 Usage ready-made components:
 ```dart
 FPCPrimaryButton(
