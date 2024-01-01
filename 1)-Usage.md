@@ -1,4 +1,4 @@
-### 1) Fill entities
+# 1) Fill entities
 Create and fill the presentational entities you need from the interfaces that this package provides:
 ```dart
 class Animations extends FPCDefaultAnimation {
@@ -41,7 +41,7 @@ class Fonts extends FPCDefaultFont {
   // Override properties
 }
 ```
-### 2) Initialize root widget
+# 2) Initialize root widget
 Initialize the main component widget at the root:
 ```dart
 void main() => runApp(
@@ -72,7 +72,7 @@ class Application extends StatelessWidget {
   }
 }
 ```
-### 3) Use components
+# 3) Use components
 All basic components are named "FPC{component-name}".\
 Usage basic components:
 ```dart
