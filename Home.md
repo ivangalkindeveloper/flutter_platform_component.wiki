@@ -50,3 +50,5 @@ Please read the main chapters to use the package.
 [Default](https://github.com/ivangalkindeveloper/flutter_platform_component/wiki/Default)
 
 [Common](https://github.com/ivangalkindeveloper/flutter_platform_component/wiki/Common)
+
+[Utility](https://github.com/ivangalkindeveloper/flutter_platform_component/wiki/Utility)
