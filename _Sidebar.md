@@ -46,3 +46,4 @@
 
 [Common](https://github.com/ivangalkindeveloper/flutter_platform_component/wiki/Common)
 
+[Utility](https://github.com/ivangalkindeveloper/flutter_platform_component/wiki/Utility)
